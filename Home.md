@@ -1,4 +1,4 @@
-Welcome to the Forex_Strategy_Proj wiki!
+### Welcome to the Forex_Strategy_Proj wiki!
 
 
 Some new text here 
